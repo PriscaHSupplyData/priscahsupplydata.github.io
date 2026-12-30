@@ -9,7 +9,7 @@ const carouselTranslations = {
       // Project Card
       clickExplore: "Cliquer pour explorer",
       projectTitle: "Tableau de Bord Demand Forecast",
-      projectDescription: "Solution de prévision complète avec Power Query, Power Pivot & DAX. 96% de précision, MAPE 5%, analyse ABC, ajustement saisonnier, et reporting S&OP interactif.",
+      projectDescription: "Solution de prévision complète avec Power Query, Power Pivot & DAX. 94,6% de précision, MAPE 5%, analyse ABC, ajustement saisonnier, et reporting S&OP interactif.",
       tagForecasting: "Prévision",
       viewProject: "Voir le Projet Complet",
       
@@ -21,7 +21,7 @@ const carouselTranslations = {
         title: "Tableau de Bord Demand Forecast",
         subtitle: "Reporting S&OP Interactif",
         intro: "Tableau de bord complet comportant :",
-        feature1: "4 KPIs avec mise en forme conditionnelle (Précision 96%, MAPE 5%, Biais 5%)",
+        feature1: "4 KPIs avec mise en forme conditionnelle (Précision 94,6%, MAPE 5%, Biais 5%)",
         feature2: "Comparaison Prévisions vs Réalisé (Jan-Nov 2025)",
         feature3: "Analyse ABC avec graphique de Pareto",
         feature4: "Prévisions par Catégorie (Ventes vs Prévisions)",
